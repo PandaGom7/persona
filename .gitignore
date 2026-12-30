@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SQLite local DB
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Next.js / Node (web/)
+web/node_modules/
+web/.next/
+web/out/
+web/.env*.local
+web/npm-debug.log*
+web/.tsbuildinfo
+
